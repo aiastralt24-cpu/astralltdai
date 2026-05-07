@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astral Ltd AI</title>
+  <link rel="icon" href="data:," />
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      width: 100%;
+      min-height: 100%;
+      background: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+
+    .landing-page {
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #ffffff;
+      padding: max(24px, env(safe-area-inset-top))
+        max(18px, env(safe-area-inset-right))
+        max(24px, env(safe-area-inset-bottom))
+        max(18px, env(safe-area-inset-left));
+    }
+
+    .landing-page img {
+      display: block;
+      width: clamp(260px, 78vw, 730px);
+      max-width: 100%;
+      max-height: 72dvh;
+      height: auto;
+      object-fit: contain;
+    }
+
+    @media (max-width: 520px) {
+      .landing-page img {
+        width: min(92vw, 420px);
+        max-height: 58dvh;
+      }
+    }
+
+    @media (orientation: landscape) and (max-height: 520px) {
+      .landing-page img {
+        width: min(70vw, 620px);
+        max-height: 78dvh;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="landing-page" aria-label="Astral Limited">
+    <img src="astral-logo.jpg" alt="Astral Limited" />
+  </main>
+</body>
+</html>
